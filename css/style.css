@@ -20,7 +20,8 @@ ul {
 }
 
 header form input {
-    min-width: 379px !important;
+    width: 100%;
+    max-width: 379px;
     outline: none !important;
 }
 
@@ -41,21 +42,21 @@ header form i {
     border-radius: 40px !important;
 }
 
+/* ── Hero Section ── */
 .top-section-left h1 {
     font-size: clamp(25px, 4vw, 60px);
     font-weight: bold;
     color: #101b2b;
     text-shadow: 0px 4px 4px #00000040;
-
 }
 
 .top-section-left p {
     color: #475467;
     font-weight: 400;
     font-size: clamp(14px, 2vw, 18px);
-    /* text-shadow: 0px 4px 4px #00000040; */
 }
 
+/* ── Second Section ── */
 .second-section span {
     color: #6B46FF;
     font-size: clamp(14px, 2vw, 18px);
@@ -78,20 +79,19 @@ header form i {
     color: #475467;
     font-weight: 400;
     font-size: clamp(14px, 2vw, 18px);
-
 }
 
 .btn-bg-1 {
     color: #344054 !important;
     background-color: #FFF !important;
     border: 1px solid #D0D5DD !important;
-
 }
 
 .bd-r {
     border-radius: 10px !important;
 }
 
+/* ── Cards ── */
 .card-cont h5 {
     color: #101828;
     font-size: clamp(15px, 4vw, 20px);
@@ -104,10 +104,32 @@ header form i {
     font-size: clamp(12px, 2vw, 16px);
 }
 
+/* ── Bottom / Mission Section ── */
 .buttom-section-left {
+    width: 100%;
     max-width: 345px;
-    max-height: 467px;
     border-radius: 10px;
+}
+
+.buttom-section-left img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+/* ── App Section images ── */
+.app-phone-img {
+    width: 100%;
+    height: auto;
+    max-width: 200px;
+    display: block;
+    margin: 0 auto;
+}
+
+/* ── Footer ── */
+.footer .container-xxl {
+    flex-wrap: wrap;
+    gap: 16px;
 }
 
 .footer-left h3 {
@@ -152,4 +174,111 @@ header form i {
     font-size: 13px;
     margin-top: 8px;
     color: #667085;
+}
+
+/* ══════════════════════════════
+   RESPONSIVE — Tablet (max 992px)
+══════════════════════════════ */
+@media (max-width: 991.98px) {
+
+    header form input {
+        max-width: 100%;
+    }
+
+    .top-section-left {
+        text-align: center;
+    }
+
+    .top-section-left ul {
+        text-align: left;
+    }
+
+    /* cards gap on mobile */
+    .card.bd-r {
+        margin-bottom: 20px;
+    }
+
+    .buttom-section-left {
+        max-width: 100%;
+        padding: 0 !important;
+        margin-bottom: 24px;
+    }
+
+    /* App section: stack phone images side by side */
+    .app-phone-img {
+        max-width: 160px;
+    }
+
+    .footer-right {
+        text-align: left;
+    }
+}
+
+/* ══════════════════════════════
+   RESPONSIVE — Mobile (max 576px)
+══════════════════════════════ */
+@media (max-width: 575.98px) {
+
+    .navbar-nav {
+        gap: 0.5rem !important;
+    }
+
+    .top-section-left {
+        padding: 0 8px;
+    }
+
+    .top-section-left p {
+        font-size: 14px;
+    }
+
+    .second-section br {
+        display: none;
+    }
+
+    /* cards full width padding reduce */
+    .card.bd-r.p-5 {
+        padding: 1.5rem !important;
+    }
+
+    /* explore section left padding remove */
+    .col-12.col-lg-6.ps-5 {
+        padding-left: 12px !important;
+    }
+
+    .top-section-left.p-5 {
+        padding: 1rem !important;
+    }
+
+    /* app store buttons responsive */
+    .d-flex.gap-4 img {
+        max-width: 130px;
+        height: auto;
+    }
+
+    /* mobile number input */
+    form input[type="text"] {
+        width: 100%;
+    }
+
+    /* footer stack */
+    .footer .container-xxl {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .footer-right {
+        text-align: left;
+    }
+
+    /* CTA section buttons */
+    .second-section .btn {
+        display: block;
+        width: 100%;
+        margin: 8px 0 !important;
+    }
+
+    /* App phone images */
+    .app-phone-img {
+        max-width: 130px;
+    }
 }
